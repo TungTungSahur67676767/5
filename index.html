@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Задание 5 — Калькулятор стоимости заказа</title>
+
+    <!-- Bootstrap используется для сетки, адаптивности и отступов. -->
+    <link
+        rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="calculator.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container-fluid px-3 px-md-4 py-3">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-auto order-2 order-md-1 text-center text-md-left mb-3 mb-md-0">
+                    <a href="https://kubsu.ru/" aria-label="Перейти на сайт КубГУ">
+                        <img
+                            id="logo"
+                            class="site-logo img-fluid rounded"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlzfjghDH0KZ26v1ESuxL5TmeENyCLX6-Bijc9av9Nzw&s=10"
+                            alt="Логотип сайта"
+                        >
+                    </a>
+                </div>
+
+                <div class="col-12 col-md order-1 order-md-2 text-center text-md-left mb-3 mb-md-0">
+                    <p class="site-title mb-0">Название сайта</p>
+                </div>
+
+                <nav class="col-12 col-md-auto order-3" aria-label="Основная навигация">
+                    <ul class="nav flex-column flex-md-row justify-content-center justify-content-md-end">
+                        <li class="nav-item">
+                            <a class="nav-link text-white px-2" href="index.html" aria-current="page">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white px-2" href="about.html">О нас</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white px-2" href="contacts.html">Контакты</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-3 py-md-4">
+        <h1 id="about" class="h2 mb-4">ЗАДАНИЕ 5 — Калькулятор стоимости заказа</h1>
+
+        <div class="row">
+            <section class="col-12 mb-4">
+                <div class="border rounded bg-white p-3">
+                    <h2 class="h4 mb-3">Калькулятор</h2>
+
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="product">Выберите товар:</label>
+                            <select class="form-control" id="product" name="product">
+                                <option value="1">Товар 1 (Основной) — 100 руб.</option>
+                                <option value="2">Товар 2 (Премиум) — 250 руб.</option>
+                                <option value="3">Товар 3 (Экономный) — 75 руб.</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quantity">Количество товара:</label>
+                            <input class="form-control" type="text" id="quantity" name="quantity" placeholder="Введите количество">
+                        </div>
+
+                        <button class="btn btn-primary" id="calculateBtn" type="button">Рассчитать стоимость</button>
+                    </form>
+
+                    <div id="error" class="mt-3"></div>
+                    <div id="result" class="mt-3"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer text-white text-center py-3 mt-auto">
+        <div class="container-fluid px-3">
+            <p class="mb-0">(c) ПИ22</p>
+        </div>
+    </footer>
+</body>
+
+</html>
